@@ -4,7 +4,7 @@
 Building a premium product and content system for a custom-furniture brand.
 
 ## Context
-Beneditto positions itself around author furniture and made-to-measure design, combining design, manufacturing and interiors. The catalog presents customizable pieces produced to order. fileciteturn17file0L2-L15
+Beneditto positions itself around author furniture and made-to-measure design, combining design, manufacturing and interiors. The catalog presents customizable pieces produced to order.
 
 ## My role
 Brand application · Creative direction · Content strategy · Catalog development · Social templates
@@ -18,15 +18,15 @@ Brand application · Creative direction · Content strategy · Catalog developme
 
 ## Product system shown in the catalog
 The catalog communicates:
-- Made-to-measure furniture and customizable dimensions/materials. fileciteturn17file0L9-L15
-- Auxiliary tables and center tables. fileciteturn17file0L18-L29
-- Natural wood and glass combinations. fileciteturn17file0L38-L45
-- Bedroom configurations including individual, matrimonial, Queen and King sizes. fileciteturn17file0L46-L59
-- Customizable shelving and finishes. fileciteturn17file0L60-L70
-- Custom 3D-printed pieces. fileciteturn17file0L71-L78
+- Made-to-measure furniture and customizable dimensions/materials.
+- Auxiliary tables and center tables.
+- Natural wood and glass combinations.
+- Bedroom configurations including individual, matrimonial, Queen and King sizes.
+- Customizable shelving and finishes.
+- Custom 3D-printed pieces.
 
 ## Visual evidence
-The catalog's cover establishes the brand direction and premium positioning (page 1); the following pages show the product presentation system, including customizable tables, furniture collections, bedrooms, shelving and 3D printing (pages 2–8). fileciteturn17file0L7-L8 fileciteturn17file0L17-L18 fileciteturn17file0L29-L30 fileciteturn17file0L38-L46 fileciteturn17file0L60-L80
+The catalog's cover establishes the brand direction and premium positioning (page 1); the following pages show the product presentation system, including customizable tables, furniture collections, bedrooms, shelving and 3D printing (pages 2–8).
 
 ## What this case proves
 I can take a brand position and turn it into a repeatable commercial system: visual identity, product presentation, content templates and a usable catalog that helps communicate a customizable offer.
